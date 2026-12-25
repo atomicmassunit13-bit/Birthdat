@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Kosar ✨</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+ --pink:#ff77bd;
+ --purple:#a879ff;
+ --gold:#ffe2a1;
+ --bg:#080512;
+}
+html{scroll-behavior:smooth}
+body{
+ background:var(--bg);
+ color:white;
+ font-family:'Outfit',sans-serif;
+ overflow-x:hidden;
+}
+#stars{
+ position:fixed;inset:0;pointer-events:none;z-index:0;
+ background:
+ radial-gradient(1px 1px at 10% 20%,white,transparent),
+ radial-gradient(2px 2px at 70% 40%,#ffc4ed,transparent),
+ radial-gradient(1px 1px at 40% 80%,white,transparent),
+ radial-gradient(2px 2px at 90% 10%,#c9aaff,transparent);
+ background-size:190px 190px;
+ animation:stars 35s linear infinite;
+}
+@keyframes stars{to{background-position:190px 380px}}
+.glow{
+ position:fixed;width:350px;height:350px;
+ border-radius:50%;filter:blur(130px);
+ opacity:.22;pointer-events:none;z-index:0;
+}
+.g1{background:#ff42b0;top:10%;left:-150px}
+.g2{background:#743cff;bottom:5%;right:-150px}
+section{position:relative;z-index:1}
+.hero{
+ min-height:100vh;display:flex;align-items:center;
+ justify-content:center;text-align:center;padding:30px;
+ flex-direction:column;
+}
+.eyebrow{
+ letter-spacing:7px;color:var(--gold);
+ font-size:11px;text-transform:uppercase;
+ animation:fade 2s both;
+}
+.script{
+ font-family:'Great Vibes',cursive;
+ font-size:clamp(75px,15vw,150px);
+ line-height:1.2;
+ background:linear-gradient(120deg,#fff,#ff8ecb,#c3a1ff,#ffe6ae);
+ background-size:300%;
+ color:transparent;background-clip:text;
+ animation:shine 5s infinite,fade 1.5s both;
+ filter:drop-shadow(0 0 30px #ff77bd55);
+}
+@keyframes shine{to{background-position:300%}}
+@keyframes fade{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+.subtitle{color:#c7bad6;letter-spacing:3px;margin:20px 0 35px}
+.btn{
+ padding:15px 32px;border:1px solid #ff91d4;
+ border-radius:50px;background:#ff72c21a;color:white;
+ cursor:pointer;font-family:inherit;letter-spacing:1px;
+ transition:.3s;backdrop-filter:blur(10px);
+}
+.btn:hover{background:#ff72c2;color:#16091c;transform:translateY(-5px);box-shadow:0 0 35px #ff72c2}
+.scroll{margin-top:70px;color:#a89bb8;font-size:12px;letter-spacing:3px}
+.section{padding:110px 20px;text-align:center}
+.heading{
+ font-size:clamp(30px,6vw,48px);font-weight:600;
+ margin-bottom:15px;
+}
+.heading span{color:var(--pink)}
+.desc{color:#b4a9c5;line-height:2;max-width:550px;margin:0 auto 45px}
+.cards{
+ max-width:1000px;margin:auto;
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:20px;
+}
+.card{
+ padding:35px 22px;border:1px solid #ffffff17;
+ border-radius:24px;
+ background:linear-gradient(145deg,#ffffff0d,#ffffff03);
+ backdrop-filter:blur(15px);transition:.4s;
+}
+.card:hover{transform:translateY(-12px);border-color:#ff8acb;box-shadow:0 15px 50px #c34d9820}
+.card .emoji{font-size:38px;margin-bottom:20px}
+.card h3{margin-bottom:12px;color:#ffd2eb}
+.card p{color:#a99eb8;font-size:14px;line-height:1.8}
+.gift{
+ width:145px;height:145px;margin:45px auto;
+ position:relative;cursor:pointer;transition:.5s;
+ display:flex;align-items:center;justify-content:center;
+ font-size:90px;filter:drop-shadow(0 0 25px #ff77bd66);
+}
+.gift:hover{transform:scale(1.15) rotate(8deg)}
+.gift-text{color:#ffb4dc;font-size:13px;letter-spacing:3px}
+.message{
+ max-width:650px;margin:35px auto;padding:35px;
+ background:#ffffff0b;border:1px solid #ffffff20;
+ border-radius:25px;line-height:2.2;color:#e5d7ed;
+ display:none;animation:fade 1s both;
+}
+.message.show{display:block}
+.message h2{font-family:'Great Vibes';font-size:48px;color:#ff9bd1}
+.timeline{
+ max-width:600px;margin:auto;text-align:left;
+ border-left:1px solid #ff8acb;padding-left:28px;
+}
+.event{padding:0 0 35px 10px;position:relative}
+.event:before{
+ content:"";position:absolute;left:-34px;top:5px;
+ width:10px;height:10px;border-radius:50%;
+ background:#ff8acb;box-shadow:0 0 15px #ff8acb;
+}
+.event h3{color:#ffb8de;margin-bottom:8px}
+.event p{color:#b9adc7;line-height:1.8}
+footer{
+ text-align:center;padding:70px 20px;color:#a99bb8;
+ font-size:13px;letter-spacing:2px;
+}
+#music{
+ position:fixed;right:20px;bottom:20px;z-index:10;
+ width:52px;height:52px;border-radius:50%;
+ border:1px solid #ff9bd1;background:#1a1025;color:white;
+ font-size:21px;cursor:pointer;box-shadow:0 0 25px #ff77bd55;
+}
+.heart{
+ position:fixed;bottom:-30px;pointer-events:none;
+ z-index:5;animation:floatUp 5s linear forwards;
+}
+@keyframes floatUp{
+ to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+canvas{position:fixed;inset:0;pointer-events:none;z-index:20}
+@media(max-width:600px){
+ .section{padding:80px 20px}
+ .cards{grid-template-columns:1fr}
+ .script{font-size:90px}
+}
+</style>
+</head>
+
+<body>
+<div id="stars"></div>
+<div class="glow g1"></div>
+<div class="glow g2"></div>
+<canvas id="confetti"></canvas>
+
+<section class="hero">
+ <div class="eyebrow">A SPECIAL DAY · A SPECIAL SOUL</div>
+ <h1 class="script">Happy Birthday</h1>
+ <h2 style="font-size:clamp(38px,9vw,75px);letter-spacing:8px;color:white">KOSAR</h2>
+ <p class="subtitle">YOUR STORY DESERVES TO SHINE ✨</p>
+ <button class="btn" onclick="document.getElementById('welcome').scrollIntoView()">DISCOVER YOUR SURPRISE ↓</button>
+ <div class="scroll">SCROLL TO EXPLORE · 2026</div>
+</section>
+
+<section class="section" id="welcome">
+ <div class="eyebrow">CHAPTER 01</div>
+ <h2 class="heading">Today is <span>All About You.</span></h2>
+ <p class="desc">
+ Some days are special, but some people make every day special.
+ Today, the universe celebrates one of its brightest stars.
+ And that star is YOU, Kosar. ✨
+ </p>
+ <div class="cards">
+  <div class="card">
+   <div class="emoji">🌷</div>
+   <h3>More Happiness</h3>
+   <p>May your days be filled with beautiful moments and endless reasons to smile.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">🌙</div>
+   <h3>Dream Bigger</h3>
+   <p>May every dream you keep in your heart find its way into reality.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">💫</div>
+   <h3>Shine Brighter</h3>
+   <p>Never stop being the unique person who makes the world more beautiful.</p>
+  </div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="eyebrow">CHAPTER 02 · A LITTLE MAGIC</div>
+ <h2 class="heading">A Gift <span>For You</span></h2>
+ <p class="desc">There is something waiting for you. Click the gift.</p>
+ <div class="gift" onclick="openGift()" id="gift">🎁</div>
+ <div class="gift-text" id="giftHint">TAP TO UNWRAP YOUR SURPRISE</div>
+ <div class="message" id="letter">
+  <h2>Dear Kosar...</h2>
+  Today is your day. I hope this new chapter brings you unexpected adventures,
+  genuine happiness, beautiful friendships and countless unforgettable memories.
+  <br><br>
+  Keep your magic. Keep your dreams. Keep being YOU.
+  <br><br>
+  You deserve a universe full of wonderful things.
+  <br><br>
+  <strong style="color:#ff9bd1">Happy Birthday, Kosar! ❤️</strong>
+ </div>
+</section>
+
+<section class="section">
+ <div class="eyebrow">CHAPTER 03</div>
+ <h2 class="heading">Your New <span>Chapter</span></h2>
+ <p class="desc">A new age. A new adventure. A thousand new possibilities.</p>
+ <div class="timeline">
+  <div class="event">
+   <h3>01 · New Adventures</h3>
+   <p>Explore places you've never seen. Experience things you've never imagined.</p>
+  </div>
+  <div class="event">
+   <h3>02 · Beautiful Memories</h3>
+   <p>Collect moments that will make you smile even years from now.</p>
+  </div>
+  <div class="event">
+   <h3>03 · Your Biggest Dreams</h3>
+   <p>Believe in yourself and give your dreams a chance to become real.</p>
+  </div>
+  <div class="event">
+   <h3>04 · Endless Happiness</h3>
+   <p>May this be your most wonderful chapter yet.</p>
+  </div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="eyebrow">THE FINAL SURPRISE</div>
+ <h2 class="script" style="font-size:75px">Make a Wish</h2>
+ <p class="desc">Close your eyes, make a wish, and let the magic begin.</p>
+ <button class="btn" onclick="celebrate()">✨ MAKE A WISH ✨</button>
+ <p id="finalText" style="margin-top:35px;color:#ffb6df;font-size:20px"></p>
+</section>
+
+<footer>
+ MADE WITH ✦ FOR KOSAR
+ <br><br>
+ <span style="font-family:'Great Vibes';font-size:32px;color:#ff9bd1">Forever Magical.</span>
+</footer>
+
+<button id="music" onclick="toggleMusic()">♫</button>
+
+<script>
+let giftOpened=false;
+function openGift(){
+ if(giftOpened)return;
+ giftOpened=true;
+ document.getElementById('gift').innerHTML='💝';
+ document.getElementById('letter').classList.add('show');
+ document.getElementById('giftHint').innerText='A LITTLE MESSAGE JUST FOR YOU ❤️';
+ confettiBurst();
+}
+function heart(){
+ const h=document.createElement('div');
+ h.className='heart';
+ h.innerHTML=['💗','✨','💕','🌸','💖'][Math.floor(Math.random()*5)];
+ h.style.left=Math.random()*100+'vw';
+ h.style.fontSize=(15+Math.random()*22)+'px';
+ document.body.appendChild(h);
+ setTimeout(()=>h.remove(),5000);
+}
+setInterval(heart,650);
+
+let audioCtx=null,osc=null,musicOn=false;
+function toggleMusic(){
+ if(!audioCtx){
+  audioCtx=new(window.AudioContext||window.webkitAudioContext)();
+ }
+ if(audioCtx.state==='suspended')audioCtx.resume();
+ musicOn=!musicOn;
+ document.getElementById('music').innerHTML=musicOn?'Ⅱ':'♫';
+ if(musicOn){
+  playNotes();
+ }else{
+  clearTimeout(noteTimer);
+ }
+}
+let noteTimer;
+function playNotes(){
+ if(!musicOn)return;
+ const notes=[261.63,329.63,392,493.88,392,329.63];
+ let i=0;
+ function next(){
+  if(!musicOn)return;
+  const o=audioCtx.createOscillator();
+  const g=audioCtx.createGain();
+  o.type='sine';o.frequency.value=notes[i%notes.length];
+  g.gain.setValueAtTime(.0001,audioCtx.currentTime);
+  g.gain.exponentialRampToValueAtTime(.045,audioCtx.currentTime+.08);
+  g.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.7);
+  o.connect(g);g.connect(audioCtx.destination);
+  o.start();o.stop(audioCtx.currentTime+.75);
+  i++;
+  noteTimer=setTimeout(next,500);
+ }
+ next();
+}
+
+const canvas=document.getElementById('confetti');
+const ctx=canvas.getContext('2d');
+let particles=[];
+function resize(){
+ canvas.width=innerWidth*devicePixelRatio;
+ canvas.height=innerHeight*devicePixelRatio;
+ ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);
+}
+resize();window.addEventListener('resize',resize);
+function confettiBurst(){
+ for(let i=0;i<180;i++){
+  particles.push({
+   x:innerWidth/2,y:innerHeight*.45,
+   vx:(Math.random()-.5)*12,
+   vy:(Math.random()-.7)*13,
+   life:100+Math.random()*50,
+   size:3+Math.random()*5,
+   color:['#ff77bd','#d2a7ff','#ffe2a1','#ffffff'][Math.floor(Math.random()*4)]
+  });
+ }
+}
+function animate(){
+ ctx.clearRect(0,0,innerWidth,innerHeight);
+ particles.forEach((p,i)=>{
+  p.x+=p.vx;p.y+=p.vy;p.vy+=.12;p.life--;
+  ctx.fillStyle=p.color;
+  ctx.globalAlpha=Math.max(0,p.life/100);
+  ctx.fillRect(p.x,p.y,p.size,p.size);
+  if(p.life<=0)particles.splice(i,1);
+ });
+ ctx.globalAlpha=1;
+ requestAnimationFrame(animate);
+}
+animate();
+function celebrate(){
+ confettiBurst();
+ for(let i=0;i<20;i++)setTimeout(heart,i*100);
+ document.getElementById('finalText').innerText=
+ 'May every wish your heart makes find its way to you. Happy Birthday Kosar! 💗';
+}
+</script>
+</body>
+</html>
